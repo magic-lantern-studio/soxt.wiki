@@ -12,7 +12,7 @@ This version of SoXt should work independently of Magic Lantern and may be used 
 
 ## Build Environment
 
-This library is dependent on the [Coin3D](https://github.com/magic-lantern-studio/coin3d) project. Please build and install that project prior to building SoXt.
+This library is dependent on the [Coin](https://github.com/magic-lantern-studio/coin) project. Please build and install that project prior to building SoXt.
 
 SoXt is built using CMake tools. It is maintained and tested on the Ubuntu 18.04 LTS 64-bit platform, although it should build for other Linux distributions.
 
