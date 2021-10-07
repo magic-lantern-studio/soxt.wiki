@@ -14,7 +14,7 @@ This page describes how to build version 1.4.0 the SoXt GUI for Coin 3D. These i
 SoXt has the following dependencies:
 
 ````
-$ sudo apt-get install libmotif-dev libxmu-dev libxpm-dev cmake
+sudo apt-get install libmotif-dev libxmu-dev libxpm-dev cmake
 ````
 
 # Download the Source
@@ -22,7 +22,7 @@ $ sudo apt-get install libmotif-dev libxmu-dev libxpm-dev cmake
 The Coin 3D SoXt source code resides on Github (https://github.com/magic-lantern-studio/soxt). It is in a Git repository and the following command can be used to retrieve the source:
 
 ````
-$ git clone --recurse-submodules --branch magiclantern https://github.com/magic-lantern-studio/soxt soxt
+git clone --recurse-submodules --branch magiclantern https://github.com/magic-lantern-studio/soxt soxt
 ````
 
 This will create the _soqx_ directory and set the branch to _magiclantern_, bringing in the sogui modifications made for the Magic Lantern project.
@@ -48,8 +48,8 @@ This will create a **soxt_build** directory containing the build Makefile hierar
 Build the SoXt library, **libSoXt.so**:
 
 ````
-$ cd soxt_build
-$ make
+cd soxt_build
+make
 ````
 
 ## Install SoXt
@@ -57,7 +57,7 @@ $ make
 To install the library, header files and documentation, do the following:
 
 ````
-$ make install
+make install
 ````
 
 The library will be installed in _/usr/local/lib/libSoXt.so_. The header files will be installed in the _/usr/local/include_ directory. HTML pages are populated in the _/usr/local/share/doc/soxt/html_ directory. The manual pages are installed into _/usr/local/man_.
