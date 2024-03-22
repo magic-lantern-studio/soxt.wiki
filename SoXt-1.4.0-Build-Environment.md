@@ -25,7 +25,7 @@ The Coin 3D SoXt source code resides on Github (https://github.com/magic-lantern
 git clone --recurse-submodules --branch magiclantern https://github.com/magic-lantern-studio/soxt soxt
 ````
 
-This will create the _soqx_ directory and set the branch to _magiclantern_, bringing in the sogui modifications made for the Magic Lantern project.
+This will create the _soqt_ directory and set the branch to _magiclantern_, bringing in the sogui modifications made for the Magic Lantern project.
 
 Note that the master branch contains the source from the original Coin3D SoXt v1.4.0 repository on Github. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern
 
