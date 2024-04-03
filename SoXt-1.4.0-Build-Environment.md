@@ -43,6 +43,9 @@ cmake -Hsoxt -Bsoxt_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE
 
 This will create a **soxt_build** directory containing the build Makefile hierarchy.
 
+> [!NOTE]
+> To create a Debug version SoXt, use "**-DCMAKE_BUILD_TYPE=Debug"**.
+
 ## Build SoXt
 
 Build the SoXt library, **libSoXt.so**:
